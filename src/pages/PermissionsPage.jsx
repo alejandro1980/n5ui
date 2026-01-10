@@ -41,6 +41,7 @@ export default function PermissionsPage() {
     <span className="permission-name">Name</span>
     <span className="permission-lastname">Last Name</span>
     <span className="permission-type">Permission type</span>
+    <span className="permission-type">Action</span>
       </li>
   </ul>
   <ul className="permission-list">
