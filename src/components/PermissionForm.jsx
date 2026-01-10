@@ -46,12 +46,14 @@ export default function PermissionForm({ selected, onSubmit }) {
         onChange={(e) => setEmployeeLastName(e.target.value)}
       />
 
-      <input
-        type="number"
-        placeholder="Permission Type Id"
+      <select
         value={permissionTypeId}
         onChange={(e) => setPermissionTypeId(e.target.value)}
-      />
+      >
+        <option value={1}>admin</option>
+        <option value={2}>manager</option>
+        <option value={3}>user</option>
+      </select>
 
       <button type="submit" style={{ marginTop: 10 }}>
         {selected ? "Modify" : "Request"}

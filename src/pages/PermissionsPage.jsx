@@ -34,14 +34,22 @@ export default function PermissionsPage() {
   <h2 className="title">Permissions</h2>
 
   <PermissionForm selected={selected} onSubmit={handleSubmit} />
-
+<ul className="permission-list">
+    
+      <li  className="permission-item">
+        <span className="permission-id">ID</span>
+    <span className="permission-name">Name</span>
+    <span className="permission-lastname">Last Name</span>
+    <span className="permission-type">Permission type</span>
+      </li>
+  </ul>
   <ul className="permission-list">
     {permissions.map(p => (
       <li key={p.id} className="permission-item">
         <span className="permission-id">{p.id}</span>
     <span className="permission-name">{p.employeeName}</span>
     <span className="permission-lastname">{p.employeeLastName}</span>
-    <span className="permission-type">Type: {p.permissionType.id}</span>
+    <span className="permission-type"> {p.permissionType.description}</span>
 
         <button
           className="edit-button"
